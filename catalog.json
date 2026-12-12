@@ -2036,6 +2036,21 @@
           }
         }
       ]
+    },
+    {
+      "name": "Spectral Unmixing (LUMIC)",
+      "description": "Spectral (lambda-stack) unmixing in QuPath; the unmixing is done by LUMIC (Linear Unmixing for Microscopy, CCI, University of Gothenburg) via Appose",
+      "author": "Michael Nelson",
+      "homepage": "https://github.com/uw-loci/qupath-extension-unmixing",
+      "releases": [
+        {
+          "name": "v0.1.0",
+          "main_url": "https://github.com/uw-loci/qupath-extension-unmixing/releases/download/v0.1.0/qupath-extension-unmixing-0.1.0-all.jar",
+          "version_range": {
+            "min": "v0.7.0"
+          }
+        }
+      ]
     }
   ]
 }
