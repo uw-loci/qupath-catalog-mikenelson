@@ -2058,6 +2058,21 @@
           }
         }
       ]
+    },
+    {
+      "name": "Confusion Matrix",
+      "description": "Scores a QuPath object classifier against hand-labeled cells: N x N confusion matrix, per-class and overall metrics, per-marker scoring of composite classes, bootstrap intervals by image or cell, and probability metrics, for one image or a whole project",
+      "author": "Michael Nelson, Kristin Gallik",
+      "homepage": "https://github.com/uw-loci/qupath-extension-confusion-matrix",
+      "releases": [
+        {
+          "name": "v0.3.0",
+          "main_url": "https://github.com/uw-loci/qupath-extension-confusion-matrix/releases/download/v0.3.0/qupath-extension-confusion-matrix-0.3.0-all.jar",
+          "version_range": {
+            "min": "v0.7.0"
+          }
+        }
+      ]
     }
   ]
 }
